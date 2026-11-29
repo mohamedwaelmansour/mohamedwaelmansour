@@ -6,7 +6,7 @@
 <!-- Typing SVG -->
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello%20I'm%20Mohamed%20Wael;Data%20Analysis%20Engineer;3rd%20Year%20AI%20Student&font=Fira%20Code&center=true&width=540&height=60&color=00ff00&vCenter=true&size=22">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello%20I'm%20Mohamed%20Wael;Data%20Analysis%20Engineer;4th%20Year%20AI%20Student&font=Fira%20Code&center=true&width=540&height=60&color=00ff00&vCenter=true&size=22">
   </a>
 </p> 
 
