@@ -1,5 +1,6 @@
 # Mohamed Wael
 **Junior Data Analyst** | SQL · Python · Power BI · Excel
+
 Fourth-year Artificial Intelligence student at Kafr El-Sheikh University, building toward data analysis and business intelligence.
 ### Projects
 - [Supermarket Sales Analysis](https://github.com/mohamedwaelmansour/supermarket-sales-analysis) — cleaned and analysed a 1,000-row retail sales dataset in pandas, explored sales by product line and branch, and built a Power BI report.
