@@ -10,7 +10,7 @@
   </a>
 </p> 
 
-- 🎓 Third-year Artificial Intelligence student  
+- 🎓 Fourth-year Artificial Intelligence student  
 - 📊 Data Analysis Engineer passionate about turning raw data into actionable insights  
 - 💡 Skilled in Python, SQL, Power BI, Excel, MongoDB, Tableau, VS Code, Git, and GitHub  
 
